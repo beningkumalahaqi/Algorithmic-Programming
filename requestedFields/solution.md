@@ -59,7 +59,7 @@ END FUNCTION
 
 ## 8. Implementation Notes
 
-The submitted function uses `let recordRequested = {}` as the result accumulator and iterates with `for (const name of requested)`. Each iteration assigns `record[name]` to `recordRequested[name]`, then the function returns the accumulator. The input record is not modified.
+The submitted function is saved verbatim in [`solution.js`](./solution.js). It uses `let recordRequested = {}` as the result accumulator and iterates with `for (const name of requested)`. Each iteration assigns `record[name]` to `recordRequested[name]`, then the function returns the accumulator. The input record is not modified.
 
 ## 9. Complexity Analysis
 
